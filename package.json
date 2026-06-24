@@ -10,7 +10,7 @@
     "@fortawesome/free-solid-svg-icons": "^5.12.1",
     "@fortawesome/react-fontawesome": "^0.1.9",
     "bootstrap": "^4.4.1",
-    "gh-pages": "^2.2.0",
+    "gh-pages": "^6.3.0",
     "jquery": "^3.4.1",
     "leaflet": "^1.6.0",
     "multiselect-react-dropdown": "^1.4.7",
@@ -20,7 +20,7 @@
     "react-bootstrap-slider": "^2.2.3",
     "react-dom": "^16.13.0",
     "react-leaflet": "^2.6.3",
-    "react-scripts": "3.4.0"
+    "react-scripts": "5.0.1"
   },
   "scripts": {
     "start": "react-scripts start",
